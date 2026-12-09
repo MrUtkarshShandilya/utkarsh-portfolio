@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recruit-AI: an AI resume-screening agent | Utkarsh Shandilya</title>
+<meta name="description" content="How Utkarsh Shandilya, a non-coder, built a working AI resume-screening agent with n8n, an LLM and a Lovable frontend for his IIT Patna capstone.">
+<meta property="og:title" content="Recruit-AI: an AI resume-screening agent | Utkarsh Shandilya">
+<meta property="og:description" content="How Utkarsh Shandilya, a non-coder, built a working AI resume-screening agent with n8n, an LLM and a Lovable frontend for his IIT Patna capstone.">
+<meta property="og:image" content="https://utkarsh-portfolio-virid.vercel.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="../index.html" class="nav-mark">US.OPS</a>
+  <div class="nav-links">
+    <a href="../index.html#work">All work</a>
+    <a href="../index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero cs-hero">
+  <div class="hero-inner">
+    <a class="cs-back" href="../index.html#work">&larr; Back to featured work</a>
+    <h1>Recruit-AI: an AI resume-screening agent</h1>
+    <p class="cs-meta">IIT Patna &middot; Professional Certificate in Product Management and Agentic AI &middot; Capstone (Jun 2025 &ndash; Feb 2026)</p>
+    <div class="stat-row">
+      <div class="stat-pill">
+        <span class="stat-value">n8n</span>
+        <span class="stat-label">Workflow backend</span>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-value">LLM</span>
+        <span class="stat-label">Resume scoring</span>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-value">Lovable</span>
+        <span class="stat-label">Frontend</span>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-value">No-code</span>
+        <span class="stat-label">Built as a non-coder</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="section-inner cs-body">
+      <h2>The short version</h2>
+      <p>For my IIT Patna capstone I built a working AI hiring assistant end to end. A recruiter adds a resume and a job description; an n8n workflow sends them to an LLM, which scores how well the resume matches the role; the result comes back to a Lovable frontend through live webhooks. I built it as a non-coder, using no-code tools.</p>
+
+      <h2>The problem it addresses</h2>
+      <p>Recruiters often screen large numbers of resumes by hand against the same job description. Recruit-AI explores how an AI agent can do the first-pass comparison consistently, so people spend their time on the candidates and decisions that matter.</p>
+
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Frontend (Lovable)</strong> &ndash; where the user adds a resume and a job description.</li>
+        <li><strong>Webhook</strong> &ndash; passes the inputs to the backend in real time.</li>
+        <li><strong>Workflow (n8n)</strong> &ndash; organises the steps and calls the LLM.</li>
+        <li><strong>LLM</strong> &ndash; scores the resume against the job description.</li>
+        <li><strong>Back to the frontend</strong> &ndash; the score is returned to the user.</li>
+      </ol>
+
+      <h2>Why it matters for my work</h2>
+      <p>The project ties directly into my MBA research on how job seekers and recruiters view AI in hiring. It also shows how I work in operations roles: I can take a manual, repetitive process and build a working automated version with no-code tools, without waiting for an engineering team.</p>
+
+      <div class="cs-next">
+        <a class="btn btn-primary" href="../index.html#contact">Get in touch</a>
+        <a class="btn" href="new-market-launch.html">Next case study &rarr;</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Utkarsh Shandilya</p>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
