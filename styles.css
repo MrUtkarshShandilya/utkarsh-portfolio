@@ -98,7 +98,8 @@ a { color: inherit; }
 }
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--paper); }
 @media (max-width: 640px) {
-  .nav-links { gap: 1rem; }
+  .nav { flex-wrap: wrap; gap: 0.75rem; }
+  .nav-links { gap: 0.9rem; flex-wrap: wrap; }
   .nav-links a { font-size: 0.68rem; }
 }
 
@@ -136,8 +137,31 @@ a { color: inherit; }
   font-size: clamp(1rem, 1.6vw, 1.15rem);
   color: var(--paper-dim);
   max-width: 42em;
+  margin: 0 0 1.75rem;
+}
+
+/* --- Call-to-action buttons --- */
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin: 0 0 3rem;
 }
+.btn {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.7rem 1.15rem;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  color: var(--paper);
+  background: var(--panel);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.btn:hover, .btn:focus-visible { border-color: var(--violet); background: var(--panel-hi); }
+.btn-primary { background: var(--violet); border-color: var(--violet); color: #fff; }
+.btn-primary:hover, .btn-primary:focus-visible { background: #6a48f0; border-color: #6a48f0; }
 
 /* --- Pipeline: signature element --- */
 .pipeline { margin: 0 0 3rem; }
@@ -282,6 +306,12 @@ a { color: inherit; }
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--paper-dim);
+  margin: 0 0 0.5rem;
+}
+.ticket-context {
+  font-size: 0.88rem;
+  font-style: italic;
+  color: rgba(241,238,247,0.5);
   margin: 0 0 1rem;
 }
 .ticket-body {
@@ -357,6 +387,14 @@ a { color: inherit; }
   margin: 0 0 1rem;
   flex-grow: 1;
 }
+.proj-link {
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--violet);
+  text-decoration: none;
+}
+.proj-link:hover, .proj-link:focus-visible { text-decoration: underline; }
 
 /* =========================================================
    TAGS — shared by skills, projects, education
